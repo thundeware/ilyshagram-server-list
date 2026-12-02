@@ -1,0 +1,13 @@
+{
+  "servers": [
+    {
+      "id": "backup",
+      "name": "Сервер от fumaz0",
+      "description": "Временно основной",
+      "host": "26.97.4.152",
+      "port": 2398,
+      "mainDcId": 2,
+      "logo": "https://raw.githubusercontent.com/thundeware/ilyshagram-server-list/main/icons/backup_logo_256.png"
+    }
+  ]
+}
